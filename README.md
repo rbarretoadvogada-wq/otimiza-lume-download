@@ -5,7 +5,7 @@ de forma automática e sempre com como desfazer.
 
 ## Baixar
 
-**[⬇ Baixar o Otimiza Lume 0.6.8 (OtimizaLume-Setup.exe)](https://github.com/rbarretoadvogada-wq/otimiza-lume-download/releases/latest/download/OtimizaLume-Setup.exe)**
+**[⬇ Baixar o Otimiza Lume 0.6.9 (OtimizaLume-Setup.exe)](https://github.com/rbarretoadvogada-wq/otimiza-lume-download/releases/latest/download/OtimizaLume-Setup.exe)**
 
 Abra o arquivo baixado: ele confere o seu Windows, baixa o instalador certo para o seu computador, verifica a
 integridade do arquivo e instala. O Windows vai pedir permissão de administrador.
